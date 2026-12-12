@@ -1,0 +1,1248 @@
+[
+ {
+  "ptype": "socks5",
+  "proxy": "172.184.147.237:2080",
+  "latency": 550,
+  "exit_ip": "20.245.136.144",
+  "https": true,
+  "anonymity": "elite",
+  "country": "US",
+  "targets": {},
+  "asn": 8075,
+  "org": "Microsoft Corporation",
+  "hosting": true,
+  "blocklisted": true,
+  "speed_kbps": 320,
+  "checked_at": "2026-12-12T11:24:00+00:00",
+  "checks": {
+   "basic": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:80",
+    "at": "2026-12-12T11:24:00+00:00",
+    "ms": 550,
+    "data": {
+     "exit_ip": "20.245.136.144"
+    }
+   },
+   "confirm": {
+    "state": "passed",
+    "target": "httpbin.org:80",
+    "at": "2026-12-12T11:24:00+00:00",
+    "ms": 316,
+    "data": {
+     "exit_ip": "20.245.136.144",
+     "anonymity": "elite"
+    }
+   },
+   "content": {
+    "state": "passed",
+    "target": "httpbin.org:80/html",
+    "at": "2026-12-12T11:24:00+00:00",
+    "ms": 310,
+    "data": {
+     "bytes": 3741
+    }
+   },
+   "https": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:443",
+    "at": "2026-12-12T11:24:01+00:00",
+    "ms": 614,
+    "limits": "a verified TLS connection to this one host worked through the proxy at this time – it says nothing about other sites, later requests or who runs the proxy"
+   }
+  },
+  "url": "socks5://172.184.147.237:2080",
+  "sites": {
+   "google": false,
+   "reddit": false,
+   "amazon": true,
+   "instagram": false,
+   "tiktok": true,
+   "discord": true
+  },
+  "streak": 13,
+  "first_seen": "2026-12-11T23:32:25+00:00",
+  "uptime_24h": 52,
+  "uptime_7d": 8,
+  "twitch": {
+   "usher": true,
+   "country": "US",
+   "exit_ip": "20.245.136.144"
+  },
+  "twitch_country": "US"
+ },
+ {
+  "ptype": "socks4",
+  "proxy": "190.104.8.142:14888",
+  "latency": 884,
+  "exit_ip": "190.104.8.142",
+  "https": true,
+  "anonymity": "elite",
+  "country": "BO",
+  "targets": {},
+  "asn": 27882,
+  "org": "Telefónica Celular de Bolivia S.A.",
+  "hosting": false,
+  "blocklisted": false,
+  "speed_kbps": 115,
+  "checked_at": "2026-12-12T11:24:00+00:00",
+  "checks": {
+   "basic": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:80",
+    "at": "2026-12-12T11:24:00+00:00",
+    "ms": 884,
+    "data": {
+     "exit_ip": "190.104.8.142"
+    }
+   },
+   "confirm": {
+    "state": "passed",
+    "target": "httpbin.org:80",
+    "at": "2026-12-12T11:24:01+00:00",
+    "ms": 661,
+    "data": {
+     "exit_ip": "190.104.8.142",
+     "anonymity": "elite"
+    }
+   },
+   "content": {
+    "state": "passed",
+    "target": "httpbin.org:80/html",
+    "at": "2026-12-12T11:24:03+00:00",
+    "ms": 2752,
+    "data": {
+     "bytes": 3741
+    }
+   },
+   "https": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:443",
+    "at": "2026-12-12T11:24:04+00:00",
+    "ms": 1068,
+    "limits": "a verified TLS connection to this one host worked through the proxy at this time – it says nothing about other sites, later requests or who runs the proxy"
+   }
+  },
+  "url": "socks4://190.104.8.142:14888",
+  "sites": {
+   "google": true,
+   "discord": true
+  },
+  "streak": 4,
+  "first_seen": "2026-12-10T06:46:56+00:00",
+  "uptime_24h": 88,
+  "uptime_7d": 28,
+  "twitch": {
+   "usher": true,
+   "country": "BO",
+   "exit_ip": "190.104.8.142"
+  },
+  "twitch_country": "BO"
+ },
+ {
+  "ptype": "http",
+  "proxy": "103.190.22.78:808",
+  "latency": 1021,
+  "exit_ip": "103.190.22.78",
+  "https": true,
+  "anonymity": "elite",
+  "country": "PK",
+  "targets": {},
+  "asn": 149986,
+  "org": "DAUD AHMAD NETWORKS (PRIVATE) LIMITED",
+  "hosting": false,
+  "blocklisted": false,
+  "speed_kbps": 69,
+  "checked_at": "2026-12-12T11:24:00+00:00",
+  "checks": {
+   "basic": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:80",
+    "at": "2026-12-12T11:24:00+00:00",
+    "ms": 1021,
+    "data": {
+     "exit_ip": "103.190.22.78"
+    }
+   },
+   "confirm": {
+    "state": "passed",
+    "target": "httpbin.org:80",
+    "at": "2026-12-12T11:24:01+00:00",
+    "ms": 1068,
+    "data": {
+     "exit_ip": "103.190.22.78",
+     "anonymity": "elite"
+    }
+   },
+   "content": {
+    "state": "passed",
+    "target": "httpbin.org:80/html",
+    "at": "2026-12-12T11:24:02+00:00",
+    "ms": 1045,
+    "data": {
+     "bytes": 3741
+    }
+   },
+   "https": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:443",
+    "at": "2026-12-12T11:24:04+00:00",
+    "ms": 1439,
+    "limits": "a verified TLS connection to this one host worked through the proxy at this time – it says nothing about other sites, later requests or who runs the proxy"
+   }
+  },
+  "url": "http://103.190.22.78:808",
+  "sites": {
+   "google": true,
+   "reddit": true,
+   "amazon": true,
+   "instagram": false,
+   "discord": true
+  },
+  "streak": 5,
+  "first_seen": "2026-12-12T07:33:51+00:00",
+  "uptime_24h": 20,
+  "uptime_7d": 3,
+  "twitch": {
+   "usher": true,
+   "country": "PK",
+   "exit_ip": "103.190.22.78"
+  },
+  "twitch_country": "PK"
+ },
+ {
+  "ptype": "http",
+  "proxy": "34.43.46.91:80",
+  "latency": 1292,
+  "exit_ip": "34.143.61.41",
+  "https": true,
+  "anonymity": "elite",
+  "country": "US",
+  "targets": {},
+  "asn": 396982,
+  "org": "Google LLC",
+  "hosting": true,
+  "blocklisted": true,
+  "speed_kbps": 162,
+  "checked_at": "2026-12-12T11:24:00+00:00",
+  "checks": {
+   "basic": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:80",
+    "at": "2026-12-12T11:24:00+00:00",
+    "ms": 1292,
+    "data": {
+     "exit_ip": "34.143.61.41"
+    }
+   },
+   "confirm": {
+    "state": "passed",
+    "target": "httpbin.org:80",
+    "at": "2026-12-12T11:24:01+00:00",
+    "ms": 852,
+    "data": {
+     "exit_ip": "34.143.61.41",
+     "anonymity": "elite"
+    }
+   },
+   "content": {
+    "state": "passed",
+    "target": "httpbin.org:80/html",
+    "at": "2026-12-12T11:24:02+00:00",
+    "ms": 802,
+    "data": {
+     "bytes": 3741
+    }
+   },
+   "https": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:443",
+    "at": "2026-12-12T11:24:04+00:00",
+    "ms": 1097,
+    "limits": "a verified TLS connection to this one host worked through the proxy at this time – it says nothing about other sites, later requests or who runs the proxy"
+   }
+  },
+  "url": "http://34.43.46.91:80",
+  "sites": {
+   "reddit": true,
+   "tiktok": true,
+   "discord": true
+  },
+  "streak": 2,
+  "first_seen": "2026-09-28T03:45:40+00:00",
+  "uptime_24h": 36,
+  "uptime_7d": 24,
+  "twitch": {
+   "usher": true,
+   "country": "US",
+   "exit_ip": "34.143.61.41"
+  },
+  "twitch_country": "US"
+ },
+ {
+  "ptype": "socks4",
+  "proxy": "125.227.169.85:38157",
+  "latency": 1140,
+  "exit_ip": "125.227.169.85",
+  "https": true,
+  "anonymity": "elite",
+  "country": "TW",
+  "targets": {},
+  "asn": 3462,
+  "org": "Chunghwa Telecom Co., Ltd.",
+  "hosting": false,
+  "blocklisted": false,
+  "speed_kbps": null,
+  "checked_at": "2026-12-12T11:24:00+00:00",
+  "checks": {
+   "basic": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:80",
+    "at": "2026-12-12T11:24:00+00:00",
+    "ms": 1140,
+    "data": {
+     "exit_ip": "125.227.169.85"
+    }
+   },
+   "confirm": {
+    "state": "passed",
+    "target": "httpbin.org:80",
+    "at": "2026-12-12T11:24:01+00:00",
+    "ms": 916,
+    "data": {
+     "exit_ip": "125.227.169.85",
+     "anonymity": "elite"
+    }
+   },
+   "content": {
+    "state": "passed",
+    "target": "httpbin.org:80/html",
+    "at": "2026-12-12T11:24:02+00:00",
+    "ms": 921,
+    "data": {
+     "bytes": 3741
+    }
+   },
+   "https": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:443",
+    "at": "2026-12-12T11:24:04+00:00",
+    "ms": 1556,
+    "limits": "a verified TLS connection to this one host worked through the proxy at this time – it says nothing about other sites, later requests or who runs the proxy"
+   }
+  },
+  "url": "socks4://125.227.169.85:38157",
+  "sites": {},
+  "streak": 65,
+  "first_seen": "2026-09-26T18:32:14+00:00",
+  "uptime_24h": 100,
+  "uptime_7d": 86,
+  "twitch": {
+   "usher": true,
+   "country": "TW",
+   "exit_ip": "125.227.169.85"
+  },
+  "twitch_country": "TW"
+ },
+ {
+  "ptype": "socks5",
+  "proxy": "112.93.204.160:10808",
+  "latency": 1879,
+  "exit_ip": "104.160.43.144",
+  "https": true,
+  "anonymity": "elite",
+  "country": "US",
+  "targets": {},
+  "asn": 25820,
+  "org": "IT7 Networks Inc",
+  "hosting": false,
+  "blocklisted": false,
+  "speed_kbps": 76,
+  "checked_at": "2026-12-12T11:24:01+00:00",
+  "checks": {
+   "basic": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:80",
+    "at": "2026-12-12T11:24:01+00:00",
+    "ms": 1879,
+    "data": {
+     "exit_ip": "104.160.43.144"
+    }
+   },
+   "confirm": {
+    "state": "passed",
+    "target": "httpbin.org:80",
+    "at": "2026-12-12T11:24:03+00:00",
+    "ms": 1628,
+    "data": {
+     "exit_ip": "104.160.43.144",
+     "anonymity": "elite"
+    }
+   },
+   "content": {
+    "state": "passed",
+    "target": "httpbin.org:80/html",
+    "at": "2026-12-12T11:24:04+00:00",
+    "ms": 1612,
+    "data": {
+     "bytes": 3741
+    }
+   },
+   "https": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:443",
+    "at": "2026-12-12T11:24:06+00:00",
+    "ms": 2140,
+    "limits": "a verified TLS connection to this one host worked through the proxy at this time – it says nothing about other sites, later requests or who runs the proxy"
+   }
+  },
+  "url": "socks5://112.93.204.160:10808",
+  "sites": {
+   "google": true,
+   "reddit": true,
+   "amazon": false,
+   "instagram": true,
+   "tiktok": true,
+   "discord": true
+  },
+  "streak": 2,
+  "first_seen": "2026-12-12T10:31:16+00:00",
+  "uptime_24h": 8,
+  "uptime_7d": 1,
+  "twitch": {
+   "usher": true,
+   "country": "US",
+   "exit_ip": "104.160.43.144"
+  },
+  "twitch_country": "US"
+ },
+ {
+  "ptype": "socks5",
+  "proxy": "23.95.130.185:30000",
+  "latency": 2350,
+  "exit_ip": "23.95.130.185",
+  "https": true,
+  "anonymity": "elite",
+  "country": "US",
+  "targets": {},
+  "asn": 36352,
+  "org": "HostPapa",
+  "hosting": true,
+  "blocklisted": false,
+  "speed_kbps": 52,
+  "checked_at": "2026-12-12T11:24:01+00:00",
+  "checks": {
+   "basic": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:80",
+    "at": "2026-12-12T11:24:01+00:00",
+    "ms": 2350,
+    "data": {
+     "exit_ip": "23.95.130.185"
+    }
+   },
+   "confirm": {
+    "state": "passed",
+    "target": "httpbin.org:80",
+    "at": "2026-12-12T11:24:03+00:00",
+    "ms": 1941,
+    "data": {
+     "exit_ip": "23.95.130.185",
+     "anonymity": "elite"
+    }
+   },
+   "content": {
+    "state": "passed",
+    "target": "httpbin.org:80/html",
+    "at": "2026-12-12T11:24:05+00:00",
+    "ms": 2082,
+    "data": {
+     "bytes": 3741
+    }
+   },
+   "https": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:443",
+    "at": "2026-12-12T11:24:10+00:00",
+    "ms": 4468,
+    "limits": "a verified TLS connection to this one host worked through the proxy at this time – it says nothing about other sites, later requests or who runs the proxy"
+   }
+  },
+  "url": "socks5://23.95.130.185:30000",
+  "sites": {
+   "google": true,
+   "reddit": false,
+   "amazon": true,
+   "instagram": false,
+   "tiktok": true,
+   "discord": true
+  },
+  "streak": 3,
+  "first_seen": "2026-12-12T09:32:11+00:00",
+  "uptime_24h": 12,
+  "uptime_7d": 2,
+  "twitch": {
+   "usher": true,
+   "country": "US",
+   "exit_ip": "23.95.130.185"
+  },
+  "twitch_country": "US"
+ },
+ {
+  "ptype": "socks5",
+  "proxy": "69.87.200.101:20075",
+  "latency": 1651,
+  "exit_ip": "144.168.115.215",
+  "https": true,
+  "anonymity": "elite",
+  "country": "US",
+  "targets": {},
+  "asn": 22552,
+  "org": "eSited Solutions",
+  "hosting": false,
+  "blocklisted": false,
+  "speed_kbps": 224,
+  "checked_at": "2026-12-12T11:24:01+00:00",
+  "checks": {
+   "basic": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:80",
+    "at": "2026-12-12T11:24:01+00:00",
+    "ms": 1651,
+    "data": {
+     "exit_ip": "144.168.115.215"
+    }
+   },
+   "confirm": {
+    "state": "passed",
+    "target": "httpbin.org:80",
+    "at": "2026-12-12T11:24:04+00:00",
+    "ms": 3457,
+    "data": {
+     "exit_ip": "144.168.115.215",
+     "anonymity": "elite"
+    }
+   },
+   "content": {
+    "state": "passed",
+    "target": "httpbin.org:80/html",
+    "at": "2026-12-12T11:24:10+00:00",
+    "ms": 5508,
+    "data": {
+     "bytes": 3741
+    }
+   },
+   "https": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:443",
+    "at": "2026-12-12T11:24:14+00:00",
+    "ms": 4643,
+    "limits": "a verified TLS connection to this one host worked through the proxy at this time – it says nothing about other sites, later requests or who runs the proxy"
+   }
+  },
+  "url": "socks5://69.87.200.101:20075",
+  "sites": {
+   "amazon": true
+  },
+  "streak": 1,
+  "first_seen": "2026-12-11T08:38:44+00:00",
+  "uptime_24h": 24,
+  "uptime_7d": 4,
+  "twitch": {
+   "usher": true,
+   "country": "US",
+   "exit_ip": "144.168.115.215"
+  },
+  "twitch_country": "US"
+ },
+ {
+  "ptype": "socks5",
+  "proxy": "178.253.99.232:1080",
+  "latency": 4172,
+  "exit_ip": "178.253.99.232",
+  "https": true,
+  "anonymity": "elite",
+  "country": "SY",
+  "targets": {},
+  "asn": 29256,
+  "org": "Syrian Telecom",
+  "hosting": false,
+  "blocklisted": false,
+  "speed_kbps": 93,
+  "checked_at": "2026-12-12T11:24:03+00:00",
+  "checks": {
+   "basic": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:80",
+    "at": "2026-12-12T11:24:03+00:00",
+    "ms": 4172,
+    "data": {
+     "exit_ip": "178.253.99.232"
+    }
+   },
+   "confirm": {
+    "state": "passed",
+    "target": "httpbin.org:80",
+    "at": "2026-12-12T11:24:04+00:00",
+    "ms": 942,
+    "data": {
+     "exit_ip": "178.253.99.232",
+     "anonymity": "elite"
+    }
+   },
+   "content": {
+    "state": "passed",
+    "target": "httpbin.org:80/html",
+    "at": "2026-12-12T11:24:05+00:00",
+    "ms": 943,
+    "data": {
+     "bytes": 3741
+    }
+   },
+   "https": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:443",
+    "at": "2026-12-12T11:24:10+00:00",
+    "ms": 4453,
+    "limits": "a verified TLS connection to this one host worked through the proxy at this time – it says nothing about other sites, later requests or who runs the proxy"
+   }
+  },
+  "url": "socks5://178.253.99.232:1080",
+  "sites": {
+   "google": true,
+   "reddit": true,
+   "amazon": true,
+   "instagram": true,
+   "discord": true
+  },
+  "streak": 4,
+  "first_seen": "2026-12-09T19:28:54+00:00",
+  "uptime_24h": 40,
+  "uptime_7d": 17,
+  "twitch": {
+   "usher": true,
+   "country": "SY",
+   "exit_ip": "178.253.99.232"
+  },
+  "twitch_country": "SY"
+ },
+ {
+  "ptype": "socks4",
+  "proxy": "154.72.204.210:1080",
+  "latency": 1467,
+  "exit_ip": "154.72.204.210",
+  "https": true,
+  "anonymity": "elite",
+  "country": "UG",
+  "targets": {},
+  "asn": 327724,
+  "org": "National Information Technology Authority Uganda",
+  "hosting": false,
+  "blocklisted": false,
+  "speed_kbps": 67,
+  "checked_at": "2026-12-12T11:24:01+00:00",
+  "checks": {
+   "basic": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:80",
+    "at": "2026-12-12T11:24:01+00:00",
+    "ms": 1467,
+    "data": {
+     "exit_ip": "154.72.204.210"
+    }
+   },
+   "confirm": {
+    "state": "passed",
+    "target": "httpbin.org:80",
+    "at": "2026-12-12T11:24:03+00:00",
+    "ms": 2305,
+    "data": {
+     "exit_ip": "154.72.204.210",
+     "anonymity": "elite"
+    }
+   },
+   "content": {
+    "state": "passed",
+    "target": "httpbin.org:80/html",
+    "at": "2026-12-12T11:24:09+00:00",
+    "ms": 6410,
+    "data": {
+     "bytes": 3741
+    }
+   },
+   "https": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:443",
+    "at": "2026-12-12T11:24:12+00:00",
+    "ms": 2999,
+    "limits": "a verified TLS connection to this one host worked through the proxy at this time – it says nothing about other sites, later requests or who runs the proxy"
+   }
+  },
+  "url": "socks4://154.72.204.210:1080",
+  "sites": {
+   "google": true,
+   "tiktok": false,
+   "discord": true
+  },
+  "streak": 1,
+  "first_seen": "2026-12-09T04:34:57+00:00",
+  "uptime_24h": 28,
+  "uptime_7d": 11,
+  "twitch": {
+   "usher": true,
+   "country": "UG",
+   "exit_ip": "154.72.204.210"
+  },
+  "twitch_country": "UG"
+ },
+ {
+  "ptype": "socks5",
+  "proxy": "65.21.252.66:10805",
+  "latency": 1862,
+  "exit_ip": "62.93.167.180",
+  "https": true,
+  "anonymity": "elite",
+  "country": "CA",
+  "targets": {},
+  "asn": 212238,
+  "org": "Datacamp Limited",
+  "hosting": true,
+  "blocklisted": false,
+  "speed_kbps": 73,
+  "checked_at": "2026-12-12T11:24:01+00:00",
+  "checks": {
+   "basic": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:80",
+    "at": "2026-12-12T11:24:01+00:00",
+    "ms": 1862,
+    "data": {
+     "exit_ip": "62.93.167.180"
+    }
+   },
+   "confirm": {
+    "state": "passed",
+    "target": "httpbin.org:80",
+    "at": "2026-12-12T11:24:03+00:00",
+    "ms": 2257,
+    "data": {
+     "exit_ip": "62.93.167.180",
+     "anonymity": "elite"
+    }
+   },
+   "content": {
+    "state": "passed",
+    "target": "httpbin.org:80/html",
+    "at": "2026-12-12T11:24:06+00:00",
+    "ms": 3035,
+    "data": {
+     "bytes": 3741
+    }
+   },
+   "https": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:443",
+    "at": "2026-12-12T11:24:12+00:00",
+    "ms": 5556,
+    "limits": "a verified TLS connection to this one host worked through the proxy at this time – it says nothing about other sites, later requests or who runs the proxy"
+   }
+  },
+  "url": "socks5://65.21.252.66:10805",
+  "sites": {
+   "google": false,
+   "reddit": true,
+   "amazon": true,
+   "instagram": false,
+   "tiktok": false,
+   "discord": true
+  },
+  "streak": 1,
+  "first_seen": "2026-09-26T21:32:14+00:00",
+  "uptime_24h": 44,
+  "uptime_7d": 51,
+  "twitch": {
+   "usher": true,
+   "country": "CA",
+   "exit_ip": "62.93.167.180"
+  },
+  "twitch_country": "CA"
+ },
+ {
+  "ptype": "socks4",
+  "proxy": "177.136.124.46:56113",
+  "latency": 4026,
+  "exit_ip": "177.136.124.46",
+  "https": true,
+  "anonymity": "elite",
+  "country": "BR",
+  "targets": {},
+  "asn": 28186,
+  "org": "ITS TELECOMUNICACOES LTDA",
+  "hosting": false,
+  "blocklisted": true,
+  "speed_kbps": null,
+  "checked_at": "2026-12-12T11:24:03+00:00",
+  "checks": {
+   "basic": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:80",
+    "at": "2026-12-12T11:24:03+00:00",
+    "ms": 4026,
+    "data": {
+     "exit_ip": "177.136.124.46"
+    }
+   },
+   "confirm": {
+    "state": "passed",
+    "target": "httpbin.org:80",
+    "at": "2026-12-12T11:24:05+00:00",
+    "ms": 1764,
+    "data": {
+     "exit_ip": "177.136.124.46",
+     "anonymity": "elite"
+    }
+   },
+   "content": {
+    "state": "passed",
+    "target": "httpbin.org:80/html",
+    "at": "2026-12-12T11:24:08+00:00",
+    "ms": 2771,
+    "data": {
+     "bytes": 3741
+    }
+   },
+   "https": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:443",
+    "at": "2026-12-12T11:24:16+00:00",
+    "ms": 8367,
+    "limits": "a verified TLS connection to this one host worked through the proxy at this time – it says nothing about other sites, later requests or who runs the proxy"
+   }
+  },
+  "url": "socks4://177.136.124.46:56113",
+  "sites": {
+   "google": true,
+   "reddit": true,
+   "amazon": true,
+   "instagram": true,
+   "tiktok": false,
+   "discord": true
+  },
+  "streak": 3,
+  "first_seen": "2026-12-05T16:27:54+00:00",
+  "uptime_24h": 48,
+  "uptime_7d": 36,
+  "twitch": {
+   "usher": true,
+   "country": "BR",
+   "exit_ip": "177.136.124.46"
+  },
+  "twitch_country": "BR"
+ },
+ {
+  "ptype": "socks4",
+  "proxy": "37.186.66.36:3629",
+  "latency": 3172,
+  "exit_ip": "37.186.66.36",
+  "https": true,
+  "anonymity": "elite",
+  "country": "AM",
+  "targets": {},
+  "asn": 49800,
+  "org": "GNC-Alfa CJSC",
+  "hosting": false,
+  "blocklisted": false,
+  "speed_kbps": 63,
+  "checked_at": "2026-12-12T11:24:02+00:00",
+  "checks": {
+   "basic": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:80",
+    "at": "2026-12-12T11:24:02+00:00",
+    "ms": 3172,
+    "data": {
+     "exit_ip": "37.186.66.36"
+    }
+   },
+   "confirm": {
+    "state": "passed",
+    "target": "httpbin.org:80",
+    "at": "2026-12-12T11:24:03+00:00",
+    "ms": 873,
+    "data": {
+     "exit_ip": "37.186.66.36",
+     "anonymity": "elite"
+    }
+   },
+   "content": {
+    "state": "passed",
+    "target": "httpbin.org:80/html",
+    "at": "2026-12-12T11:24:08+00:00",
+    "ms": 4726,
+    "data": {
+     "bytes": 3741
+    }
+   },
+   "https": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:443",
+    "at": "2026-12-12T11:24:17+00:00",
+    "ms": 9197,
+    "limits": "a verified TLS connection to this one host worked through the proxy at this time – it says nothing about other sites, later requests or who runs the proxy"
+   }
+  },
+  "url": "socks4://37.186.66.36:3629",
+  "sites": {
+   "amazon": true
+  },
+  "streak": 1,
+  "first_seen": "2026-11-04T01:25:03+00:00",
+  "uptime_24h": 24,
+  "uptime_7d": 8,
+  "twitch": {
+   "usher": true,
+   "country": "AM",
+   "exit_ip": "37.186.66.36"
+  },
+  "twitch_country": "AM"
+ },
+ {
+  "ptype": "socks5",
+  "proxy": "177.253.115.250:1080",
+  "latency": 754,
+  "exit_ip": "177.253.115.250",
+  "https": true,
+  "anonymity": "elite",
+  "country": "CO",
+  "targets": {},
+  "asn": 13489,
+  "org": "EPM Telecomunicaciones S.A. E.S.P.",
+  "hosting": false,
+  "blocklisted": false,
+  "speed_kbps": null,
+  "checked_at": "2026-12-12T11:24:00+00:00",
+  "checks": {
+   "basic": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:80",
+    "at": "2026-12-12T11:24:00+00:00",
+    "ms": 754,
+    "data": {
+     "exit_ip": "177.253.115.250"
+    }
+   },
+   "confirm": {
+    "state": "passed",
+    "target": "httpbin.org:80",
+    "at": "2026-12-12T11:24:03+00:00",
+    "ms": 1439,
+    "data": {
+     "exit_ip": "177.253.115.250",
+     "anonymity": "elite"
+    }
+   },
+   "content": {
+    "state": "passed",
+    "target": "httpbin.org:80/html",
+    "at": "2026-12-12T11:24:03+00:00",
+    "ms": 585,
+    "data": {
+     "bytes": 3741
+    }
+   },
+   "https": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:443",
+    "at": "2026-12-12T11:24:08+00:00",
+    "ms": 4964,
+    "limits": "a verified TLS connection to this one host worked through the proxy at this time – it says nothing about other sites, later requests or who runs the proxy"
+   }
+  },
+  "url": "socks5://177.253.115.250:1080",
+  "sites": {},
+  "streak": 1,
+  "first_seen": "2026-12-09T23:29:31+00:00",
+  "uptime_24h": 16,
+  "uptime_7d": 9,
+  "twitch": {
+   "usher": true,
+   "country": "CO",
+   "exit_ip": "177.253.115.250"
+  },
+  "twitch_country": "CO"
+ },
+ {
+  "ptype": "socks4",
+  "proxy": "45.162.225.114:59341",
+  "latency": 1876,
+  "exit_ip": "45.162.225.114",
+  "https": true,
+  "anonymity": "elite",
+  "country": "BR",
+  "targets": {},
+  "asn": 268533,
+  "org": "RIONET TECNOLOGIA EM INTERNET EIRELI - ME",
+  "hosting": false,
+  "blocklisted": true,
+  "speed_kbps": null,
+  "checked_at": "2026-12-12T11:24:03+00:00",
+  "checks": {
+   "basic": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:80",
+    "at": "2026-12-12T11:24:03+00:00",
+    "ms": 1876,
+    "data": {
+     "exit_ip": "45.162.225.114"
+    }
+   },
+   "confirm": {
+    "state": "passed",
+    "target": "httpbin.org:80",
+    "at": "2026-12-12T11:24:05+00:00",
+    "ms": 1866,
+    "data": {
+     "exit_ip": "45.162.225.114",
+     "anonymity": "elite"
+    }
+   },
+   "content": {
+    "state": "passed",
+    "target": "httpbin.org:80/html",
+    "at": "2026-12-12T11:24:06+00:00",
+    "ms": 913,
+    "data": {
+     "bytes": 3741
+    }
+   },
+   "https": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:443",
+    "at": "2026-12-12T11:24:08+00:00",
+    "ms": 1372,
+    "limits": "a verified TLS connection to this one host worked through the proxy at this time – it says nothing about other sites, later requests or who runs the proxy"
+   }
+  },
+  "url": "socks4://45.162.225.114:59341",
+  "sites": {},
+  "streak": 1,
+  "first_seen": "2026-09-27T05:35:43+00:00",
+  "uptime_24h": 12,
+  "uptime_7d": 13,
+  "twitch": {
+   "usher": true,
+   "country": "BR",
+   "exit_ip": "45.162.225.114"
+  },
+  "twitch_country": "BR"
+ },
+ {
+  "ptype": "socks4",
+  "proxy": "103.150.109.242:1080",
+  "latency": 2170,
+  "exit_ip": "103.150.109.242",
+  "https": true,
+  "anonymity": "elite",
+  "country": "ID",
+  "targets": {},
+  "asn": 17995,
+  "org": "PT iForte Global Internet",
+  "hosting": false,
+  "blocklisted": false,
+  "speed_kbps": null,
+  "checked_at": "2026-12-12T11:24:02+00:00",
+  "checks": {
+   "basic": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:80",
+    "at": "2026-12-12T11:24:02+00:00",
+    "ms": 2170,
+    "data": {
+     "exit_ip": "103.150.109.242"
+    }
+   },
+   "confirm": {
+    "state": "passed",
+    "target": "httpbin.org:80",
+    "at": "2026-12-12T11:24:04+00:00",
+    "ms": 2213,
+    "data": {
+     "exit_ip": "103.150.109.242",
+     "anonymity": "elite"
+    }
+   },
+   "content": {
+    "state": "passed",
+    "target": "httpbin.org:80/html",
+    "at": "2026-12-12T11:24:10+00:00",
+    "ms": 6302,
+    "data": {
+     "bytes": 3741
+    }
+   },
+   "https": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:443",
+    "at": "2026-12-12T11:24:15+00:00",
+    "ms": 4931,
+    "limits": "a verified TLS connection to this one host worked through the proxy at this time – it says nothing about other sites, later requests or who runs the proxy"
+   }
+  },
+  "url": "socks4://103.150.109.242:1080",
+  "sites": {
+   "google": false,
+   "amazon": true,
+   "discord": true
+  },
+  "streak": 1,
+  "first_seen": "2026-12-10T00:55:05+00:00",
+  "uptime_24h": 4,
+  "uptime_7d": 10,
+  "twitch": {
+   "usher": true,
+   "country": "ID",
+   "exit_ip": "103.150.109.242"
+  },
+  "twitch_country": "ID"
+ },
+ {
+  "ptype": "socks4",
+  "proxy": "36.67.88.77:4153",
+  "latency": 4519,
+  "exit_ip": "36.67.88.77",
+  "https": true,
+  "anonymity": "elite",
+  "country": "ID",
+  "targets": {},
+  "asn": 7713,
+  "org": "Telekomunikasi Indonesia (PT)",
+  "hosting": false,
+  "blocklisted": true,
+  "speed_kbps": null,
+  "checked_at": "2026-12-12T11:24:07+00:00",
+  "checks": {
+   "basic": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:80",
+    "at": "2026-12-12T11:24:07+00:00",
+    "ms": 4519,
+    "data": {
+     "exit_ip": "36.67.88.77"
+    }
+   },
+   "confirm": {
+    "state": "passed",
+    "target": "httpbin.org:80",
+    "at": "2026-12-12T11:27:56+00:00",
+    "ms": 3505,
+    "data": {
+     "exit_ip": "36.67.88.77",
+     "anonymity": "elite"
+    }
+   },
+   "content": {
+    "state": "passed",
+    "target": "httpbin.org:80/html",
+    "at": "2026-12-12T11:27:58+00:00",
+    "ms": 2484,
+    "data": {
+     "bytes": 3741
+    }
+   },
+   "https": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:443",
+    "at": "2026-12-12T11:28:01+00:00",
+    "ms": 2287,
+    "limits": "a verified TLS connection to this one host worked through the proxy at this time – it says nothing about other sites, later requests or who runs the proxy"
+   }
+  },
+  "url": "socks4://36.67.88.77:4153",
+  "sites": {
+   "google": true,
+   "reddit": true,
+   "amazon": true,
+   "tiktok": false,
+   "discord": true
+  },
+  "streak": 1,
+  "first_seen": "2026-10-30T06:40:03+00:00",
+  "uptime_24h": 4,
+  "uptime_7d": 14,
+  "twitch": {
+   "usher": true,
+   "country": "ID",
+   "exit_ip": "36.67.88.77"
+  },
+  "twitch_country": "ID"
+ },
+ {
+  "ptype": "socks5",
+  "proxy": "69.87.200.101:20025",
+  "latency": 5686,
+  "exit_ip": "104.222.242.137",
+  "https": true,
+  "anonymity": "elite",
+  "country": "US",
+  "targets": {},
+  "asn": 22552,
+  "org": "eSited Solutions",
+  "hosting": false,
+  "blocklisted": false,
+  "speed_kbps": null,
+  "checked_at": "2026-12-12T11:24:05+00:00",
+  "checks": {
+   "basic": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:80",
+    "at": "2026-12-12T11:24:05+00:00",
+    "ms": 5686,
+    "data": {
+     "exit_ip": "104.222.242.137"
+    }
+   },
+   "confirm": {
+    "state": "passed",
+    "target": "httpbin.org:80",
+    "at": "2026-12-12T11:27:58+00:00",
+    "ms": 5533,
+    "data": {
+     "exit_ip": "104.222.242.137",
+     "anonymity": "elite"
+    }
+   },
+   "content": {
+    "state": "passed",
+    "target": "httpbin.org:80/html",
+    "at": "2026-12-12T11:28:09+00:00",
+    "ms": 3450,
+    "data": {
+     "bytes": 3741
+    }
+   },
+   "https": {
+    "state": "passed",
+    "target": "checkip.amazonaws.com:443",
+    "at": "2026-12-12T11:28:17+00:00",
+    "ms": 7944,
+    "limits": "a verified TLS connection to this one host worked through the proxy at this time – it says nothing about other sites, later requests or who runs the proxy"
+   }
+  },
+  "url": "socks5://69.87.200.101:20025",
+  "sites": {
+   "reddit": false,
+   "instagram": false,
+   "discord": true
+  },
+  "streak": 1,
+  "first_seen": "2026-12-07T04:33:35+00:00",
+  "uptime_24h": 16,
+  "uptime_7d": 10,
+  "twitch": {
+   "usher": true,
+   "country": "US",
+   "exit_ip": "104.222.242.137"
+  },
+  "twitch_country": "US"
+ }
+]
